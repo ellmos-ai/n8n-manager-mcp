@@ -794,6 +794,10 @@ describe("metadata and manifest parity", () => {
     const readmeDe = fs.readFileSync(path.join(repoRoot, "README_de.md"), "utf-8");
     expect(readmeEn).toContain("assets/terminal-workflow.svg");
     expect(readmeDe).toContain("assets/terminal-workflow.svg");
+
+    // The READMEs ship in the npm tarball, so the image they embed must ship too.
+    const pkg = JSON.parse(fs.readFileSync(path.join(repoRoot, "package.json"), "utf-8"));
+    expect(pkg.files).toContain("assets/terminal-workflow.svg");
   });
 
   it("verifies safety state machine Mermaid diagram (stateDiagram-v2) and P-022 quick install sections", () => {
