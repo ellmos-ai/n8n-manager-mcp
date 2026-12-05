@@ -215,6 +215,7 @@ describe("repository hygiene", () => {
       "llms.txt",
       "SECURITY.md",
       "scripts/smoke-mcp.js",
+      "assets/terminal-workflow.svg",
     ]);
     expect(packageJson.files).not.toContain("MARKETING-LOG.txt");
     expect(packageJson.files).not.toContain("config/");

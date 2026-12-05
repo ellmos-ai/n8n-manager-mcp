@@ -35,7 +35,8 @@
     "smithery.yaml",
     "llms.txt",
     "SECURITY.md",
-    "scripts/smoke-mcp.js"
+    "scripts/smoke-mcp.js",
+    "assets/terminal-workflow.svg"
   ],
   "scripts": {
     "build": "node node_modules/typescript/bin/tsc",
