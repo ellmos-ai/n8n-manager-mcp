@@ -4,11 +4,11 @@
   "version": "0.1.21",
   "title": "n8n Manager MCP",
   "description": "MCP server for n8n workflow management -- view, create, sync and manage workflows via AI.",
-  "websiteUrl": "https://github.com/ellmos-ai/n8n-manager-mcp",
+  "websiteUrl": "https://github.com/open201miles/n8n-manager-mcp",
   "repository": {
-    "url": "https://github.com/ellmos-ai/n8n-manager-mcp",
+    "url": "https://github.com/open201miles/n8n-manager-mcp",
     "source": "github",
-    "id": "ellmos-ai/n8n-manager-mcp"
+    "id": "open201miles/n8n-manager-mcp"
   },
   "packages": [
     {

@@ -16,7 +16,7 @@ Wir veröffentlichen Sicherheitspatches für die aktuelle Haupt- und Minor-Versi
 Wenn Sie eine Sicherheitslücke in **n8n-manager-mcp** finden, melden Sie diese bitte verantwortungsvoll:
 
 1. **Kein öffentliches Issue eröffnen**
-2. **GitHub Private Vulnerability Reporting verwenden** ([Security Advisories](https://github.com/ellmos-ai/n8n-manager-mcp/security/advisories/new))
+2. **GitHub Private Vulnerability Reporting verwenden** ([Security Advisories](https://github.com/open201miles/n8n-manager-mcp/security/advisories/new))
 3. Beschreibung, Schritte zur Reproduktion und potenzielle Auswirkungen beifügen
 
 ### So melden Sie ein Problem
@@ -62,7 +62,7 @@ We release security patches for the active major and minor release lines:
 If you discover a security vulnerability in **n8n-manager-mcp**, please report it responsibly:
 
 1. **Do NOT open a public issue**
-2. **Use GitHub Private Vulnerability Reporting** ([Security Advisories](https://github.com/ellmos-ai/n8n-manager-mcp/security/advisories/new))
+2. **Use GitHub Private Vulnerability Reporting** ([Security Advisories](https://github.com/open201miles/n8n-manager-mcp/security/advisories/new))
 3. Include description, reproduction steps, and potential impact
 
 ### How to Report

@@ -7,8 +7,8 @@
 *[ellmos-ai](https://github.com/ellmos-ai) ファミリーおよび [open-bricks](https://github.com/open-bricks) の統括プロジェクトの一員です。*
 
 [![npm](https://img.shields.io/npm/v/n8n-manager-mcp.svg)](https://www.npmjs.com/package/n8n-manager-mcp)
-[![テスト](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/ellmos-ai/n8n-manager-mcp/actions/workflows/tests.yml)
-[![MCP ツール](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/ellmos-ai/n8n-manager-mcp)
+[![テスト](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/open201miles/n8n-manager-mcp/actions/workflows/tests.yml)
+[![MCP ツール](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/open201miles/n8n-manager-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-blue.svg)](https://nodejs.org)
 [![安全性](https://img.shields.io/badge/Safety-Backups%20%7C%20Audit%20%7C%20Read--Only-success.svg)](SECURITY.md)
 [![セキュリティ](https://img.shields.io/badge/Security-48h%20SLA%20%7C%20Local--First-blue.svg)](SECURITY.md)
@@ -215,8 +215,8 @@ sequenceDiagram
 ## ディレクトリ掲載状況
 
 - [npm パッケージ](https://www.npmjs.com/package/n8n-manager-mcp): `n8n-manager-mcp` として公開
-- [Glama 掲載ページ](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp): ellmos-ai リポジトリの公開ディレクトリページ
-- [Enterprise DNA ディレクトリ](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): `ellmos-ai/n8n-manager-mcp` の追加公開掲載
+- [Glama 掲載ページ](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp): ellmos-ai リポジトリの公開ディレクトリページ
+- [Enterprise DNA ディレクトリ](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): `open201miles/n8n-manager-mcp` の追加公開掲載
 - [PulseMCP 掲載ページ](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager): `ellmos-ai-n8n-manager` として登録
 - MCP 名前空間の状況: このリポジトリには `server.json` と `mcpName` のメタデータがあり、その名前は `io.github.ellmos-ai/n8n-manager-mcp` です。一部のエコシステムディレクトリでは、インデックスが更新されるまで旧名称 `io.github.lukisch/n8n-manager-mcp` が表示されます。
 - 検索語の例: `n8n MCP server`、`n8n workflow management MCP`、`AI assistant n8n workflows`、`ellmos-ai n8n-manager-mcp`。
@@ -553,7 +553,7 @@ Blocked: n8n Manager is in read-only mode. Disable read_only via n8n_set_safety_
 ## 任意の n8n-workflow-manager 接続
 
 n8n 自体には、ワークフローを変更した *理由* の記録機能がありません。関連プロジェクトの
-[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager) は、バージョン、変更ごとに必須の判断記録、同期履歴をローカルデータベースに保存します。`n8n_manager_history` を使うと、この MCP サーバーからその記録を参照できます。
+[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) は、バージョン、変更ごとに必須の判断記録、同期履歴をローカルデータベースに保存します。`n8n_manager_history` を使うと、この MCP サーバーからその記録を参照できます。
 
 この連携は **任意利用かつ読み取り専用** です:
 
@@ -640,7 +640,7 @@ npm run smoke         # Manual stdio MCP smoke test (requires npm run build firs
 
 ## 関連プロジェクト
 
-- **[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager)** — 人間向けの **状態と履歴のレイヤー**（Web UI + REST API、Python）です。ワークフローごとの変更履歴と判断ログ、グラフのビジュアル表示、複数サーバー同期を提供します。この MCP サーバーと**対で使う**設計です。MCP は作成／更新／削除／有効化を行う **AI の操作レイヤー**で、マネージャーでは確認、記録、ロールバックを行います。**メモリとコンテキスト（ロードマップ）:** MCP サーバーだけでは、破壊的変更の前にエージェントが過去のコンテキストを確認することを *保証* できません。その強制はクライアントに依存しないマネージャー側に置き、会話コンテキストには [ctx](https://github.com/ctxrs/ctx)（Apache-2.0）のようなプル型履歴インデックスを任意で利用できます。計画中: 共有履歴／判断ストアと、変更前に履歴確認を促すガード。
+- **[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager)** — 人間向けの **状態と履歴のレイヤー**（Web UI + REST API、Python）です。ワークフローごとの変更履歴と判断ログ、グラフのビジュアル表示、複数サーバー同期を提供します。この MCP サーバーと**対で使う**設計です。MCP は作成／更新／削除／有効化を行う **AI の操作レイヤー**で、マネージャーでは確認、記録、ロールバックを行います。**メモリとコンテキスト（ロードマップ）:** MCP サーバーだけでは、破壊的変更の前にエージェントが過去のコンテキストを確認することを *保証* できません。その強制はクライアントに依存しないマネージャー側に置き、会話コンテキストには [ctx](https://github.com/ctxrs/ctx)（Apache-2.0）のようなプル型履歴インデックスを任意で利用できます。計画中: 共有履歴／判断ストアと、変更前に履歴確認を促すガード。
 - [n8n](https://n8n.io/) -- ワークフロー自動化プラットフォーム
 
 ## ライセンス
@@ -662,28 +662,28 @@ MIT
 
 | サーバー | ツール数 | 主な用途 | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | ファイルシステム、プロセス管理、対話型セッション、クラウドロックに配慮した操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | コード解析、JSON 修復、インポート整理、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | ファイル修復、形式変換、バッチ処理 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| **[n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp)** | **19** | **AI アシスタントによる n8n ワークフロー管理** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | MCP スタックの検索、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | ローカル優先の LLM メモリ、知識、状態管理、ルーティング、スウォーム制御 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（アルファ） |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | サーバー運用: 稼働確認、ログ解析、デプロイのドライラン、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（アルファ） |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | ヘッドレス Blender によるアセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（アルファ） |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | モデル非依存のコンピューター操作: 画面取得、安全性チェック付き操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（アルファ） |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | ファイルシステム、プロセス管理、対話型セッション、クラウドロックに配慮した操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | コード解析、JSON 修復、インポート整理、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ファイル修復、形式変換、バッチ処理 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| **[n8n Manager](https://github.com/open201miles/n8n-manager-mcp)** | **19** | **AI アシスタントによる n8n ワークフロー管理** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP スタックの検索、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | ローカル優先の LLM メモリ、知識、状態管理、ルーティング、スウォーム制御 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（アルファ） |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | サーバー運用: 稼働確認、ログ解析、デプロイのドライラン、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（アルファ） |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | ヘッドレス Blender によるアセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（アルファ） |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | モデル非依存のコンピューター操作: 画面取得、安全性チェック付き操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（アルファ） |
 
 ### AI インフラ
 
 | プロジェクト | 説明 |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | LLM エージェント向けのローカル優先テキストベース OS — 113 以上のハンドラー、550 以上のツール、SQLite メモリ |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Open Compute MCP を支えるモデル非依存のコンピューター操作コア |
-| [clutch](https://github.com/ellmos-ai/clutch) | 自動ルーティングと予算追跡を備えたプロバイダー非依存の LLM オーケストレーション |
+| [open-compute](https://github.com/open201miles/open-compute) | Open Compute MCP を支えるモデル非依存のコンピューター操作コア |
+| [clutch](https://github.com/open201miles/clutch) | 自動ルーティングと予算追跡を備えたプロバイダー非依存の LLM オーケストレーション |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | 軽量なエージェントメモリ、コネクター、自動化インフラ |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | セルフホスト型 AI 研究スタック（Ollama + n8n + Rinnsal + KnowledgeDigest） |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Claude Code 向け自律型エージェントチェーンフレームワーク |
-| [gardener](https://github.com/ellmos-ai/gardener) | データベース駆動型の最小構成 LLM OS プロトタイプ（4 関数、1 テーブル） |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | LLM OS 向けテストフレームワーク（7 つの評価軸） |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | セルフホスト型 AI 研究スタック（Ollama + n8n + Rinnsal + KnowledgeDigest） |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Claude Code 向け自律型エージェントチェーンフレームワーク |
+| [gardener](https://github.com/open201miles/gardener) | データベース駆動型の最小構成 LLM OS プロトタイプ（4 関数、1 テーブル） |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | LLM OS 向けテストフレームワーク（7 つの評価軸） |
 
 ### デスクトップソフトウェアと関連ツール
 

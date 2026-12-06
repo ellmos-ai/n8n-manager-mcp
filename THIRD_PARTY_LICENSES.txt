@@ -2,7 +2,7 @@
 THIRD-PARTY SOFTWARE LICENSES & LEVEL 1 SBOM AUDIT TRAIL
 ================================================================================
 
-Project:               ellmos-ai/n8n-manager-mcp
+Project:               open201miles/n8n-manager-mcp
 Version:               0.1.21 (frozen per T-20260920-167562623)
 Stand:                 2026-10-01 (Re-Audited: 2026-11-08)
 Repository License:    MIT License (see LICENSE)

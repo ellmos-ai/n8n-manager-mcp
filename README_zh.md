@@ -7,8 +7,8 @@
 *属于 [ellmos-ai](https://github.com/ellmos-ai) 项目系列和 [open-bricks](https://github.com/open-bricks) 统合项目。*
 
 [![npm](https://img.shields.io/npm/v/n8n-manager-mcp.svg)](https://www.npmjs.com/package/n8n-manager-mcp)
-[![测试](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/ellmos-ai/n8n-manager-mcp/actions/workflows/tests.yml)
-[![MCP 工具](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/ellmos-ai/n8n-manager-mcp)
+[![测试](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/open201miles/n8n-manager-mcp/actions/workflows/tests.yml)
+[![MCP 工具](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/open201miles/n8n-manager-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-blue.svg)](https://nodejs.org)
 [![安全性](https://img.shields.io/badge/Safety-Backups%20%7C%20Audit%20%7C%20Read--Only-success.svg)](SECURITY.md)
 [![安全防护](https://img.shields.io/badge/Security-48h%20SLA%20%7C%20Local--First-blue.svg)](SECURITY.md)
@@ -215,8 +215,8 @@ sequenceDiagram
 ## 目录收录状态
 
 - [npm 包](https://www.npmjs.com/package/n8n-manager-mcp)：以 `n8n-manager-mcp` 名称发布
-- [Glama 收录页](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp)：ellmos-ai 仓库的公开目录页面
-- [Enterprise DNA 目录](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/)：`ellmos-ai/n8n-manager-mcp` 的额外公开目录条目
+- [Glama 收录页](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp)：ellmos-ai 仓库的公开目录页面
+- [Enterprise DNA 目录](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/)：`open201miles/n8n-manager-mcp` 的额外公开目录条目
 - [PulseMCP 收录页](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager)：索引名称为 `ellmos-ai-n8n-manager`
 - MCP 命名空间状态：此仓库包含 `server.json` 和 `mcpName` 元数据，标识为 `io.github.ellmos-ai/n8n-manager-mcp`；在索引刷新前，一些生态目录仍显示旧名称 `io.github.lukisch/n8n-manager-mcp`。
 - 搜索语境：以下查询最匹配：`n8n MCP server`、`n8n workflow management MCP`、`AI assistant n8n workflows` 和 `ellmos-ai n8n-manager-mcp`。
@@ -553,7 +553,7 @@ Blocked: n8n Manager is in read-only mode. Disable read_only via n8n_set_safety_
 ## 可选的 n8n-workflow-manager 集成
 
 n8n 本身不记录工作流修改的*原因*。关联项目
-[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager) 会在本地数据库中保存版本、每次修改必须记录的决策以及同步历史。
+[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) 会在本地数据库中保存版本、每次修改必须记录的决策以及同步历史。
 `n8n_manager_history` 让此 MCP 服务器能够读取这些记录。
 
 此集成**可选启用且只读**：
@@ -646,7 +646,7 @@ npm run smoke         # Manual stdio MCP smoke test (requires npm run build firs
 
 ## 相关项目
 
-- **[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager)** — 面向**人类的状态与历史层**（Web UI + REST API，Python）：逐工作流变更历史与决策日志、可视化图查看器、多服务器同步。它与此 MCP 服务器设计为**配套使用**：MCP 是 **AI 操作层**（创建/更新/删除/启用），管理器用于审查、记录和回滚。**记忆与上下文（路线图）：**单靠 MCP 服务器无法**保证**智能体在破坏性变更前检查历史上下文——这种强制检查应由管理器以客户端无关的方式负责；对话上下文可选地来自按需拉取的历史索引，例如 [ctx](https://github.com/ctxrs/ctx)（Apache-2.0）。计划内容：共享历史/决策存储，以及一个*修改前检查历史*的保护机制。
+- **[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager)** — 面向**人类的状态与历史层**（Web UI + REST API，Python）：逐工作流变更历史与决策日志、可视化图查看器、多服务器同步。它与此 MCP 服务器设计为**配套使用**：MCP 是 **AI 操作层**（创建/更新/删除/启用），管理器用于审查、记录和回滚。**记忆与上下文（路线图）：**单靠 MCP 服务器无法**保证**智能体在破坏性变更前检查历史上下文——这种强制检查应由管理器以客户端无关的方式负责；对话上下文可选地来自按需拉取的历史索引，例如 [ctx](https://github.com/ctxrs/ctx)（Apache-2.0）。计划内容：共享历史/决策存储，以及一个*修改前检查历史*的保护机制。
 - [n8n](https://n8n.io/) -- 工作流自动化平台
 
 ## 许可证
@@ -668,28 +668,28 @@ MIT
 
 | 服务器 | 工具数 | 重点领域 | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | 文件系统、进程管理、交互式会话、可安全处理云同步锁的操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | 代码分析、JSON 修复、导入语句、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| **[n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp)** | **19** | **通过 AI 助手管理 n8n 工作流** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | MCP 技术栈发现、配置管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | 本地优先的 LLM 记忆、知识、状态、路由和蜂群编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha）|
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | 服务器操作：健康检查、日志分析、部署演练、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha）|
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | 无头 Blender 资产质检和 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha）|
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | 模型无关的计算机操作：捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha）|
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | 文件系统、进程管理、交互式会话、可安全处理云同步锁的操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | 代码分析、JSON 修复、导入语句、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| **[n8n Manager](https://github.com/open201miles/n8n-manager-mcp)** | **19** | **通过 AI 助手管理 n8n 工作流** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP 技术栈发现、配置管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | 本地优先的 LLM 记忆、知识、状态、路由和蜂群编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha）|
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | 服务器操作：健康检查、日志分析、部署演练、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha）|
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | 无头 Blender 资产质检和 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha）|
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | 模型无关的计算机操作：捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha）|
 
 ### AI 基础设施
 
 | 项目 | 说明 |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | 面向 LLM 智能体的本地优先文本操作系统——113+ 个处理器、550+ 个工具、SQLite 记忆 |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | 为 Open Compute MCP 提供支持的模型无关计算机操作核心 |
-| [clutch](https://github.com/ellmos-ai/clutch) | 供应商中立的 LLM 编排，支持自动路由和预算跟踪 |
+| [open-compute](https://github.com/open201miles/open-compute) | 为 Open Compute MCP 提供支持的模型无关计算机操作核心 |
+| [clutch](https://github.com/open201miles/clutch) | 供应商中立的 LLM 编排，支持自动路由和预算跟踪 |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | 轻量级智能体记忆、连接器和自动化基础设施 |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | 自托管 AI 研究技术栈（Ollama + n8n + Rinnsal + KnowledgeDigest）|
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | 面向 Claude Code 的自主智能体链框架 |
-| [gardener](https://github.com/ellmos-ai/gardener) | 极简、由数据库驱动的 LLM 操作系统原型（4 个函数、1 张表）|
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | 用于 LLM 操作系统的测试框架（7 个维度）|
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | 自托管 AI 研究技术栈（Ollama + n8n + Rinnsal + KnowledgeDigest）|
+| [MarbleRun](https://github.com/open201miles/marblerun) | 面向 Claude Code 的自主智能体链框架 |
+| [gardener](https://github.com/open201miles/gardener) | 极简、由数据库驱动的 LLM 操作系统原型（4 个函数、1 张表）|
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | 用于 LLM 操作系统的测试框架（7 个维度）|
 
 ### 桌面软件与关联工具
 
