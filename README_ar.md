@@ -7,8 +7,8 @@
 *جزء من عائلة [ellmos-ai](https://github.com/ellmos-ai) والمظلّة [open-bricks](https://github.com/open-bricks).*
 
 [![npm](https://img.shields.io/npm/v/n8n-manager-mcp.svg)](https://www.npmjs.com/package/n8n-manager-mcp)
-[![الاختبارات](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/ellmos-ai/n8n-manager-mcp/actions/workflows/tests.yml)
-[![أدوات MCP](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/ellmos-ai/n8n-manager-mcp)
+[![الاختبارات](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/open201miles/n8n-manager-mcp/actions/workflows/tests.yml)
+[![أدوات MCP](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/open201miles/n8n-manager-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-blue.svg)](https://nodejs.org)
 [![السلامة](https://img.shields.io/badge/Safety-Backups%20%7C%20Audit%20%7C%20Read--Only-success.svg)](SECURITY.md)
 [![الأمان](https://img.shields.io/badge/Security-48h%20SLA%20%7C%20Local--First-blue.svg)](SECURITY.md)
@@ -215,8 +215,8 @@ sequenceDiagram
 ## حالة الأدلة
 
 - [حزمة npm](https://www.npmjs.com/package/n8n-manager-mcp): منشورة باسم `n8n-manager-mcp`
-- [إدراج Glama](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp): صفحة دليل عامة لمستودع ellmos-ai
-- [دليل Enterprise DNA](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): إدراج عام إضافي لـ `ellmos-ai/n8n-manager-mcp`
+- [إدراج Glama](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp): صفحة دليل عامة لمستودع ellmos-ai
+- [دليل Enterprise DNA](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): إدراج عام إضافي لـ `open201miles/n8n-manager-mcp`
 - [إدراج PulseMCP](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager): مفهرس باسم `ellmos-ai-n8n-manager`
 - حالة مساحة أسماء MCP: يحتوي هذا المستودع على بيانات `server.json` و`mcpName` الوصفية لـ `io.github.ellmos-ai/n8n-manager-mcp`؛ وما زالت بعض أدلة المنظومة تعرض الاسم القديم `io.github.lukisch/n8n-manager-mcp` إلى أن تُحدّث فهارسها.
 - سياق البحث: أفضل عبارات المطابقة هي `n8n MCP server` و`n8n workflow management MCP` و`AI assistant n8n workflows` و`ellmos-ai n8n-manager-mcp`.
@@ -553,7 +553,7 @@ Blocked: n8n Manager is in read-only mode. Disable read_only via n8n_set_safety_
 ## اختياري: تكامل n8n-workflow-manager
 
 لا يحتفظ n8n بسجل يوضح *سبب* تغيير تدفق العمل. أما المشروع الشقيق
-[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager) فيفعل ذلك: فهو
+[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) فيفعل ذلك: فهو
 يحفظ الإصدارات وقرارًا إلزاميًا لكل تعديل وسجل مزامنة في قاعدة بيانات محلية.
 تتيح `n8n_manager_history` قراءة هذه السجلات من خادم MCP هذا.
 
@@ -644,7 +644,7 @@ npm run smoke         # Manual stdio MCP smoke test (requires npm run build firs
 
 ## مشاريع ذات صلة
 
-- **[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager)** — **الحالة والسجل للبشر** (Web UI + REST API، Python): سجل تغييرات وقرارات لكل تدفق عمل، وعارض رسومي، ومزامنة متعددة الخوادم. صُمم ليكون **قرينًا** لخادم MCP هذا — فـMCP هو **طبقة إجراءات الذكاء الاصطناعي** (create/update/delete/activate)، أما manager فيُستخدم للمراجعة والتوثيق والتراجع. **الذاكرة والسياق (خارطة الطريق):** لا يستطيع خادم MCP وحده *ضمان* أن يفحص الوكيل السياق السابق قبل تغيير هدّام — فهذا الإنفاذ مسؤولية manager المحايد تجاه العميل؛ ويمكن جلب سياق المحادثة اختياريًا من فهرس سجل يُسحب عند الطلب مثل [ctx](https://github.com/ctxrs/ctx) (Apache-2.0). المخطط: مخزن مشترك للسجل والقرارات + آلية تحقق من السجل قبل التعديل.
+- **[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager)** — **الحالة والسجل للبشر** (Web UI + REST API، Python): سجل تغييرات وقرارات لكل تدفق عمل، وعارض رسومي، ومزامنة متعددة الخوادم. صُمم ليكون **قرينًا** لخادم MCP هذا — فـMCP هو **طبقة إجراءات الذكاء الاصطناعي** (create/update/delete/activate)، أما manager فيُستخدم للمراجعة والتوثيق والتراجع. **الذاكرة والسياق (خارطة الطريق):** لا يستطيع خادم MCP وحده *ضمان* أن يفحص الوكيل السياق السابق قبل تغيير هدّام — فهذا الإنفاذ مسؤولية manager المحايد تجاه العميل؛ ويمكن جلب سياق المحادثة اختياريًا من فهرس سجل يُسحب عند الطلب مثل [ctx](https://github.com/ctxrs/ctx) (Apache-2.0). المخطط: مخزن مشترك للسجل والقرارات + آلية تحقق من السجل قبل التعديل.
 - [n8n](https://n8n.io/) -- منصة أتمتة تدفقات العمل
 
 ## الترخيص
@@ -666,28 +666,28 @@ MIT
 
 | الخادم | الأدوات | مجال التركيز | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | نظام الملفات وإدارة العمليات والجلسات التفاعلية وعمليات آمنة من أقفال المزامنة السحابية | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | تحليل الشيفرة وإصلاح JSON وimports وdiffs وregex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | إصلاح الملفات وتحويل التنسيقات والعمليات المجمّعة | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| **[n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp)** | **19** | **إدارة تدفقات عمل n8n عبر مساعدات الذكاء الاصطناعي** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | اكتشاف مجموعة MCP وإدارة ملفات التعريف ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | ذاكرة ومعرفة وحالة وتوجيه لـLLM بنهج محلي أولًا، وتنسيق الأسراب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | عمليات الخادم: فحوص الصحة وتحليل السجلات وتجارب النشر التشخيصية وفحص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | فحص جودة أصول Blender دون واجهة والتحقق من إعادة استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | استخدام الحاسوب دون اعتماد على نموذج محدد: الالتقاط وإجراءات بضوابط سلامة وWindows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | نظام الملفات وإدارة العمليات والجلسات التفاعلية وعمليات آمنة من أقفال المزامنة السحابية | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | تحليل الشيفرة وإصلاح JSON وimports وdiffs وregex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | إصلاح الملفات وتحويل التنسيقات والعمليات المجمّعة | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| **[n8n Manager](https://github.com/open201miles/n8n-manager-mcp)** | **19** | **إدارة تدفقات عمل n8n عبر مساعدات الذكاء الاصطناعي** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | اكتشاف مجموعة MCP وإدارة ملفات التعريف ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | ذاكرة ومعرفة وحالة وتوجيه لـLLM بنهج محلي أولًا، وتنسيق الأسراب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | عمليات الخادم: فحوص الصحة وتحليل السجلات وتجارب النشر التشخيصية وفحص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | فحص جودة أصول Blender دون واجهة والتحقق من إعادة استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | استخدام الحاسوب دون اعتماد على نموذج محدد: الالتقاط وإجراءات بضوابط سلامة وWindows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### البنية التحتية للذكاء الاصطناعي
 
 | المشروع | الوصف |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | نظام تشغيل نصي محلي أولًا لوكلاء LLM — أكثر من 113 معالجًا و550 أداة وذاكرة SQLite |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | نواة استخدام حاسوب دون اعتماد على نموذج محدد تدعم Open Compute MCP |
-| [clutch](https://github.com/ellmos-ai/clutch) | تنسيق LLM محايد للمزوّد مع توجيه تلقائي وتتبع الميزانية |
+| [open-compute](https://github.com/open201miles/open-compute) | نواة استخدام حاسوب دون اعتماد على نموذج محدد تدعم Open Compute MCP |
+| [clutch](https://github.com/open201miles/clutch) | تنسيق LLM محايد للمزوّد مع توجيه تلقائي وتتبع الميزانية |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | ذاكرة خفيفة للوكلاء وموصلات وبنية أتمتة |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | مجموعة أبحاث ذكاء اصطناعي مستضافة ذاتيًا (Ollama + n8n + Rinnsal + KnowledgeDigest) |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | إطار سلاسل وكلاء مستقلة لـ Claude Code |
-| [gardener](https://github.com/ellmos-ai/gardener) | نموذج أولي مبسّط لنظام تشغيل LLM قائم على قاعدة بيانات (4 وظائف وجدول واحد) |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | إطار اختبار لأنظمة تشغيل LLM (7 أبعاد) |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | مجموعة أبحاث ذكاء اصطناعي مستضافة ذاتيًا (Ollama + n8n + Rinnsal + KnowledgeDigest) |
+| [MarbleRun](https://github.com/open201miles/marblerun) | إطار سلاسل وكلاء مستقلة لـ Claude Code |
+| [gardener](https://github.com/open201miles/gardener) | نموذج أولي مبسّط لنظام تشغيل LLM قائم على قاعدة بيانات (4 وظائف وجدول واحد) |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | إطار اختبار لأنظمة تشغيل LLM (7 أبعاد) |
 
 ### برامج سطح المكتب والأدوات الشقيقة
 

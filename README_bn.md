@@ -7,8 +7,8 @@
 *[ellmos-ai](https://github.com/ellmos-ai) পরিবার এবং [open-bricks](https://github.com/open-bricks) ছাতার অংশ।*
 
 [![npm](https://img.shields.io/npm/v/n8n-manager-mcp.svg)](https://www.npmjs.com/package/n8n-manager-mcp)
-[![পরীক্ষা](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/ellmos-ai/n8n-manager-mcp/actions/workflows/tests.yml)
-[![MCP টুল](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/ellmos-ai/n8n-manager-mcp)
+[![পরীক্ষা](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/open201miles/n8n-manager-mcp/actions/workflows/tests.yml)
+[![MCP টুল](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/open201miles/n8n-manager-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-blue.svg)](https://nodejs.org)
 [![নিরাপত্তা](https://img.shields.io/badge/Safety-Backups%20%7C%20Audit%20%7C%20Read--Only-success.svg)](SECURITY.md)
 [![সুরক্ষা](https://img.shields.io/badge/Security-48h%20SLA%20%7C%20Local--First-blue.svg)](SECURITY.md)
@@ -215,8 +215,8 @@ sequenceDiagram
 ## ডিরেক্টরির অবস্থা
 
 - [npm প্যাকেজ](https://www.npmjs.com/package/n8n-manager-mcp): `n8n-manager-mcp` নামে প্রকাশিত
-- [Glama তালিকা](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp): ellmos-ai রিপোজিটরির প্রকাশ্য ডিরেক্টরি পৃষ্ঠা
-- [Enterprise DNA ডিরেক্টরি](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): `ellmos-ai/n8n-manager-mcp`-এর অতিরিক্ত প্রকাশ্য ডিরেক্টরি তালিকা
+- [Glama তালিকা](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp): ellmos-ai রিপোজিটরির প্রকাশ্য ডিরেক্টরি পৃষ্ঠা
+- [Enterprise DNA ডিরেক্টরি](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): `open201miles/n8n-manager-mcp`-এর অতিরিক্ত প্রকাশ্য ডিরেক্টরি তালিকা
 - [PulseMCP তালিকা](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager): `ellmos-ai-n8n-manager` নামে সূচিভুক্ত
 - MCP নেমস্পেসের অবস্থা: এই রিপোজিটরিতে `server.json` ও `mcpName` মেটাডেটা `io.github.ellmos-ai/n8n-manager-mcp`-এর জন্য রয়েছে; কিছু ইকোসিস্টেম ডিরেক্টরির সূচি হালনাগাদ না হওয়া পর্যন্ত পুরোনো `io.github.lukisch/n8n-manager-mcp` নাম দেখায়।
 - অনুসন্ধানের প্রসঙ্গ: `n8n MCP server`, `n8n workflow management MCP`, `AI assistant n8n workflows` এবং `ellmos-ai n8n-manager-mcp` দিয়ে সবচেয়ে ভালোভাবে মেলে।
@@ -553,7 +553,7 @@ Blocked: n8n Manager is in read-only mode. Disable read_only via n8n_set_safety_
 ## ঐচ্ছিক: n8n-workflow-manager সংযোগ
 
 n8n নিজে ওয়ার্কফ্লো *কেন* বদলেছে তার রেকর্ড রাখে না। পাশের প্রকল্প
-[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager) তা করে: এটি স্থানীয়
+[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) তা করে: এটি স্থানীয়
 ডেটাবেসে সংস্করণ, প্রতিটি পরিবর্তনের জন্য বাধ্যতামূলক সিদ্ধান্ত এবং সিঙ্ক ইতিহাস রাখে।
 `n8n_manager_history` এই MCP সার্ভার থেকে সেই রেকর্ড পড়তে দেয়।
 
@@ -644,7 +644,7 @@ npm run smoke         # Manual stdio MCP smoke test (requires npm run build firs
 
 ## সংশ্লিষ্ট প্রকল্প
 
-- **[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager)** — মানুষের জন্য **অবস্থা ও ইতিহাস স্তর** (Web UI + REST API, Python): প্রতি-ওয়ার্কফ্লো পরিবর্তনের ইতিহাস ও সিদ্ধান্তের লগ, দৃশ্যমান গ্রাফ দর্শক, বহু-সার্ভার সিঙ্ক। এই MCP সার্ভারের সঙ্গে **জোড়া** হিসেবে নকশা করা — MCP হলো **এআই অ্যাকশন স্তর** (তৈরি/হালনাগাদ/মুছে ফেলা/সক্রিয় করা); ম্যানেজারে পর্যালোচনা, নথিভুক্তকরণ ও রোলব্যাক করা হয়। **স্মৃতি ও প্রসঙ্গ (রোডম্যাপ):** একা MCP সার্ভার *নিশ্চয়তা দিতে পারে না* যে ধ্বংসাত্মক পরিবর্তনের আগে এজেন্ট আগের প্রসঙ্গ পরীক্ষা করবে — এই প্রয়োগ ম্যানেজারের কাজ (ক্লায়েন্ট-নিরপেক্ষ); কথোপকথনমূলক প্রসঙ্গ ঐচ্ছিকভাবে চাহিদামতো ইতিহাস সূচি যেমন [ctx](https://github.com/ctxrs/ctx) (Apache-2.0) থেকেও আসতে পারে। পরিকল্পনা: যৌথ ইতিহাস/সিদ্ধান্ত সংরক্ষণ এবং *পরিবর্তনের আগে ইতিহাস পরীক্ষা* রক্ষাব্যবস্থা।
+- **[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager)** — মানুষের জন্য **অবস্থা ও ইতিহাস স্তর** (Web UI + REST API, Python): প্রতি-ওয়ার্কফ্লো পরিবর্তনের ইতিহাস ও সিদ্ধান্তের লগ, দৃশ্যমান গ্রাফ দর্শক, বহু-সার্ভার সিঙ্ক। এই MCP সার্ভারের সঙ্গে **জোড়া** হিসেবে নকশা করা — MCP হলো **এআই অ্যাকশন স্তর** (তৈরি/হালনাগাদ/মুছে ফেলা/সক্রিয় করা); ম্যানেজারে পর্যালোচনা, নথিভুক্তকরণ ও রোলব্যাক করা হয়। **স্মৃতি ও প্রসঙ্গ (রোডম্যাপ):** একা MCP সার্ভার *নিশ্চয়তা দিতে পারে না* যে ধ্বংসাত্মক পরিবর্তনের আগে এজেন্ট আগের প্রসঙ্গ পরীক্ষা করবে — এই প্রয়োগ ম্যানেজারের কাজ (ক্লায়েন্ট-নিরপেক্ষ); কথোপকথনমূলক প্রসঙ্গ ঐচ্ছিকভাবে চাহিদামতো ইতিহাস সূচি যেমন [ctx](https://github.com/ctxrs/ctx) (Apache-2.0) থেকেও আসতে পারে। পরিকল্পনা: যৌথ ইতিহাস/সিদ্ধান্ত সংরক্ষণ এবং *পরিবর্তনের আগে ইতিহাস পরীক্ষা* রক্ষাব্যবস্থা।
 - [n8n](https://n8n.io/) -- ওয়ার্কফ্লো স্বয়ংক্রিয়করণ প্ল্যাটফর্ম
 
 ## লাইসেন্স
@@ -666,28 +666,28 @@ MIT
 
 | সার্ভার | টুল | মূল ক্ষেত্র | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | ফাইল-ব্যবস্থা, প্রসেস পরিচালনা, ইন্টার‌্যাকটিভ সেশন ও ক্লাউড লক-সহনশীল কাজ | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | কোড বিশ্লেষণ, JSON মেরামত, আমদানি, পার্থক্য ও রেগুলার এক্সপ্রেশন | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | ফাইল মেরামত, বিন্যাস রূপান্তর এবং ব্যাচ কাজ | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| **[n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp)** | **19** | **AI সহকারীর মাধ্যমে n8n ওয়ার্কফ্লো পরিচালনা** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | MCP স্ট্যাক আবিষ্কার, প্রোফাইল পরিচালনা ও নিয়ন্ত্রণ স্তর | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | স্থানীয়-প্রথম LLM স্মৃতি, জ্ঞান, অবস্থা, রাউটিং ও ঝাঁক সমন্বয় | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | সার্ভারের কাজ: স্বাস্থ্য যাচাই, লগ বিশ্লেষণ, স্থাপন পরীক্ষামূলকভাবে চালানো ও মেইল ত্রুটি-নির্ণয় | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | গ্রাফিক্যাল ইন্টারফেস ছাড়া Blender সম্পদের QA ও FBX পুনরায় আমদানি যাচাই | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | মডেল-নিরপেক্ষ কম্পিউটার ব্যবহার: ধারণ, নিরাপত্তা-নিয়ন্ত্রিত অ্যাকশন, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | ফাইল-ব্যবস্থা, প্রসেস পরিচালনা, ইন্টার‌্যাকটিভ সেশন ও ক্লাউড লক-সহনশীল কাজ | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | কোড বিশ্লেষণ, JSON মেরামত, আমদানি, পার্থক্য ও রেগুলার এক্সপ্রেশন | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ফাইল মেরামত, বিন্যাস রূপান্তর এবং ব্যাচ কাজ | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| **[n8n Manager](https://github.com/open201miles/n8n-manager-mcp)** | **19** | **AI সহকারীর মাধ্যমে n8n ওয়ার্কফ্লো পরিচালনা** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP স্ট্যাক আবিষ্কার, প্রোফাইল পরিচালনা ও নিয়ন্ত্রণ স্তর | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | স্থানীয়-প্রথম LLM স্মৃতি, জ্ঞান, অবস্থা, রাউটিং ও ঝাঁক সমন্বয় | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | সার্ভারের কাজ: স্বাস্থ্য যাচাই, লগ বিশ্লেষণ, স্থাপন পরীক্ষামূলকভাবে চালানো ও মেইল ত্রুটি-নির্ণয় | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | গ্রাফিক্যাল ইন্টারফেস ছাড়া Blender সম্পদের QA ও FBX পুনরায় আমদানি যাচাই | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | মডেল-নিরপেক্ষ কম্পিউটার ব্যবহার: ধারণ, নিরাপত্তা-নিয়ন্ত্রিত অ্যাকশন, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### AI অবকাঠামো
 
 | প্রকল্প | বিবরণ |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | LLM এজেন্টের জন্য স্থানীয়-প্রথম পাঠ্য-ভিত্তিক OS — 113+ হ্যান্ডলার, 550+ টুল, SQLite স্মৃতি |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Open Compute MCP-কে চালিত করা মডেল-নিরপেক্ষ কম্পিউটার-ব্যবহার মূল |
-| [clutch](https://github.com/ellmos-ai/clutch) | স্বয়ংক্রিয় রাউটিং ও বাজেট অনুসরণসহ প্রোভাইডার-নিরপেক্ষ LLM সমন্বয় |
+| [open-compute](https://github.com/open201miles/open-compute) | Open Compute MCP-কে চালিত করা মডেল-নিরপেক্ষ কম্পিউটার-ব্যবহার মূল |
+| [clutch](https://github.com/open201miles/clutch) | স্বয়ংক্রিয় রাউটিং ও বাজেট অনুসরণসহ প্রোভাইডার-নিরপেক্ষ LLM সমন্বয় |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | হালকা এজেন্ট স্মৃতি, সংযোগকারী এবং স্বয়ংক্রিয়করণ অবকাঠামো |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | নিজস্ব সার্ভারে চালানো AI গবেষণা স্ট্যাক (Ollama + n8n + Rinnsal + KnowledgeDigest) |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Claude Code-এর জন্য স্বায়ত্তশাসিত এজেন্ট-শৃঙ্খল কাঠামো |
-| [gardener](https://github.com/ellmos-ai/gardener) | ন্যূনতম ডেটাবেস-চালিত LLM OS নমুনা (4টি ফাংশন, 1টি সারণি) |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | LLM অপারেটিং সিস্টেম পরীক্ষার কাঠামো (7টি মাত্রা) |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | নিজস্ব সার্ভারে চালানো AI গবেষণা স্ট্যাক (Ollama + n8n + Rinnsal + KnowledgeDigest) |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Claude Code-এর জন্য স্বায়ত্তশাসিত এজেন্ট-শৃঙ্খল কাঠামো |
+| [gardener](https://github.com/open201miles/gardener) | ন্যূনতম ডেটাবেস-চালিত LLM OS নমুনা (4টি ফাংশন, 1টি সারণি) |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | LLM অপারেটিং সিস্টেম পরীক্ষার কাঠামো (7টি মাত্রা) |
 
 ### ডেস্কটপ সফটওয়্যার ও সংশ্লিষ্ট টুল
 

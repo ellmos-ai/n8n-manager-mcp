@@ -70,12 +70,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/n8n-manager-mcp.git"
+    "url": "git+https://github.com/open201miles/n8n-manager-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/n8n-manager-mcp/issues"
+    "url": "https://github.com/open201miles/n8n-manager-mcp/issues"
   },
-  "homepage": "https://github.com/ellmos-ai/n8n-manager-mcp#readme",
+  "homepage": "https://github.com/open201miles/n8n-manager-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "update-notifier": "^7.3.1",

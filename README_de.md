@@ -7,8 +7,8 @@
 *Teil der [ellmos-ai](https://github.com/ellmos-ai)-Familie und des [open-bricks](https://github.com/open-bricks)-Dachverbunds.*
 
 [![npm](https://img.shields.io/npm/v/n8n-manager-mcp.svg)](https://www.npmjs.com/package/n8n-manager-mcp)
-[![Tests](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/ellmos-ai/n8n-manager-mcp/actions/workflows/tests.yml)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/ellmos-ai/n8n-manager-mcp)
+[![Tests](https://img.shields.io/badge/Tests-213%20passed-brightgreen.svg)](https://github.com/open201miles/n8n-manager-mcp/actions/workflows/tests.yml)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-19%20tools-blue.svg)](https://github.com/open201miles/n8n-manager-mcp)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-blue.svg)](https://nodejs.org)
 [![Sicherheit](https://img.shields.io/badge/Sicherheit-Backups%20%7C%20Audit%20%7C%20Read--Only-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-48h%20SLA%20%7C%20Local--First-blue.svg)](SECURITY.md)
@@ -215,8 +215,8 @@ sequenceDiagram
 ## Verzeichnis-Status
 
 - [npm-Paket](https://www.npmjs.com/package/n8n-manager-mcp): veröffentlicht als `n8n-manager-mcp`
-- [Glama-Eintrag](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp): öffentliche Verzeichnisseite für das ellmos-ai-Repo
-- [Enterprise-DNA-Verzeichnis](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): zusätzlicher öffentlicher Verzeichniseintrag für `ellmos-ai/n8n-manager-mcp`
+- [Glama-Eintrag](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp): öffentliche Verzeichnisseite für das ellmos-ai-Repo
+- [Enterprise-DNA-Verzeichnis](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): zusätzlicher öffentlicher Verzeichniseintrag für `open201miles/n8n-manager-mcp`
 - [PulseMCP-Eintrag](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager): indexiert als `ellmos-ai-n8n-manager`
 - MCP-Namespace-Status: Dieses Repo enthält `server.json` und `mcpName`-Metadaten für `io.github.ellmos-ai/n8n-manager-mcp`; einzelne Ökosystem-Verzeichnisse zeigen bis zur Index-Aktualisierung noch den älteren Namen `io.github.lukisch/n8n-manager-mcp`.
 - Suchkontext: am besten auffindbar über `n8n MCP server`, `n8n workflow management MCP`, `AI assistant n8n workflows` und `ellmos-ai n8n-manager-mcp`.
@@ -349,7 +349,7 @@ npm install -g n8n-manager-mcp
 Kopiere diesen Prompt in Claude Code, Cursor, Codex oder Antigravity:
 
 ```text
-Installiere und konfiguriere den n8n-manager-mcp Server aus https://github.com/ellmos-ai/n8n-manager-mcp (npm-Paket n8n-manager-mcp) in meiner MCP-Client-Konfiguration, hinterlege N8N_MANAGER_API_KEY und N8N_MANAGER_SERVER_URL in der Host-Umgebung statt in Prompts und führe bei einem lokalen Klon npm test && npm run smoke aus.
+Installiere und konfiguriere den n8n-manager-mcp Server aus https://github.com/open201miles/n8n-manager-mcp (npm-Paket n8n-manager-mcp) in meiner MCP-Client-Konfiguration, hinterlege N8N_MANAGER_API_KEY und N8N_MANAGER_SERVER_URL in der Host-Umgebung statt in Prompts und führe bei einem lokalen Klon npm test && npm run smoke aus.
 ```
 
 ---
@@ -561,7 +561,7 @@ Blocked: n8n Manager is in read-only mode. Disable read_only via n8n_set_safety_
 ## Optional: Anbindung an den n8n-workflow-manager
 
 n8n selbst speichert nicht, *warum* ein Workflow geändert wurde. Das Geschwisterprojekt
-[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager) tut genau das:
+[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager) tut genau das:
 Es verwaltet Versionen, eine verpflichtende Entscheidung pro Mutation und eine
 Sync-Historie in einer lokalen Datenbank. `n8n_manager_history` macht diesen Datensatz
 aus diesem MCP-Server lesbar.
@@ -662,7 +662,7 @@ Beiträge sind herzlich willkommen! Bitte beachte die Richtlinien in [CONTRIBUTI
 
 ## Verwandte Projekte
 
-- **[n8n-workflow-manager](https://github.com/ellmos-ai/n8n-workflow-manager)** — die **Zustands- und Verlaufsebene für Menschen** (Weboberfläche + REST-API, Python): Änderungsverlauf und Entscheidungsprotokoll pro Workflow, visueller Graph-Viewer und Synchronisierung mehrerer Server. Als **Ergänzung** zu diesem MCP-Server konzipiert: Das MCP ist die **Aktionsschicht für KI** (Erstellen/Aktualisieren/Löschen/Aktivieren); im Manager kannst du Änderungen prüfen, dokumentieren und rückgängig machen. **Gedächtnis und Kontext (Roadmap):** Ein MCP-Server allein kann nicht *garantieren*, dass ein Agent vor einer destruktiven Änderung den vorherigen Kontext prüft. Diese Absicherung gehört in den Manager und ist unabhängig vom Client. Gesprächskontext kann optional aus einem abrufbasierten Verlaufsindex wie [ctx](https://github.com/ctxrs/ctx) (Apache-2.0) stammen. Geplant sind ein gemeinsamer Verlaufs- und Entscheidungsspeicher sowie eine Schutzregel `check-history-before-mutating`.
+- **[n8n-workflow-manager](https://github.com/open201miles/n8n-workflow-manager)** — die **Zustands- und Verlaufsebene für Menschen** (Weboberfläche + REST-API, Python): Änderungsverlauf und Entscheidungsprotokoll pro Workflow, visueller Graph-Viewer und Synchronisierung mehrerer Server. Als **Ergänzung** zu diesem MCP-Server konzipiert: Das MCP ist die **Aktionsschicht für KI** (Erstellen/Aktualisieren/Löschen/Aktivieren); im Manager kannst du Änderungen prüfen, dokumentieren und rückgängig machen. **Gedächtnis und Kontext (Roadmap):** Ein MCP-Server allein kann nicht *garantieren*, dass ein Agent vor einer destruktiven Änderung den vorherigen Kontext prüft. Diese Absicherung gehört in den Manager und ist unabhängig vom Client. Gesprächskontext kann optional aus einem abrufbasierten Verlaufsindex wie [ctx](https://github.com/ctxrs/ctx) (Apache-2.0) stammen. Geplant sind ein gemeinsamer Verlaufs- und Entscheidungsspeicher sowie eine Schutzregel `check-history-before-mutating`.
 - [n8n](https://n8n.io/) -- Die Plattform zur Workflow-Automatisierung
 
 ## Lizenz
@@ -685,28 +685,28 @@ Dieser MCP-Server ist Teil des **[ellmos-ai](https://github.com/ellmos-ai)**-Ök
 
 | Server | Werkzeuge | Schwerpunkt | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 46 | Dateisystem, Prozessverwaltung, interaktive Sitzungen und Operationen mit Schutz vor Cloud-Sperren | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | Codeanalyse, JSON-Reparatur, Importverarbeitung, Diffs und reguläre Ausdrücke | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | Dateireparatur, Formatkonvertierung und Stapelverarbeitung | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| **[n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp)** | **19** | **Verwaltung von n8n-Workflows mit KI-Assistenten** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 20 | MCP-Stack-Erkennung, Profilverwaltung und Steuerungsebene | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | Local-first-LLM-Gedächtnis, Wissen, Zustand, Routing und Schwarmorchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | Serverbetrieb: Zustandsprüfungen, Loganalyse, Deployment-Probeläufe und Maildiagnose | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 3 | Qualitätssicherung für Blender-Assets ohne Benutzeroberfläche und Prüfung des FBX-Reimports | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 10 | Modellunabhängige Computernutzung: Erfassung, sicherheitsgesteuerte Aktionen und Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 46 | Dateisystem, Prozessverwaltung, interaktive Sitzungen und Operationen mit Schutz vor Cloud-Sperren | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Codeanalyse, JSON-Reparatur, Importverarbeitung, Diffs und reguläre Ausdrücke | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Dateireparatur, Formatkonvertierung und Stapelverarbeitung | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| **[n8n Manager](https://github.com/open201miles/n8n-manager-mcp)** | **19** | **Verwaltung von n8n-Workflows mit KI-Assistenten** | **[`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp)** |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 20 | MCP-Stack-Erkennung, Profilverwaltung und Steuerungsebene | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | Local-first-LLM-Gedächtnis, Wissen, Zustand, Routing und Schwarmorchestrierung | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | Serverbetrieb: Zustandsprüfungen, Loganalyse, Deployment-Probeläufe und Maildiagnose | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 3 | Qualitätssicherung für Blender-Assets ohne Benutzeroberfläche und Prüfung des FBX-Reimports | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 10 | Modellunabhängige Computernutzung: Erfassung, sicherheitsgesteuerte Aktionen und Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### KI-Infrastruktur
 
 | Projekt | Beschreibung |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | Lokales, textbasiertes Betriebssystem für LLM-Agenten — 113+ Handler, 550+ Tools, SQLite-Speicher |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Modellunabhängiger Computernutzungskern für Open Compute MCP |
-| [clutch](https://github.com/ellmos-ai/clutch) | Anbieterneutrale LLM-Orchestrierung mit automatischer Weiterleitung und Budgetverfolgung |
+| [open-compute](https://github.com/open201miles/open-compute) | Modellunabhängiger Computernutzungskern für Open Compute MCP |
+| [clutch](https://github.com/open201miles/clutch) | Anbieterneutrale LLM-Orchestrierung mit automatischer Weiterleitung und Budgetverfolgung |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | Leichtgewichtige Infrastruktur für Agentengedächtnis, Konnektoren und Automatisierung |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | Selbstgehosteter KI-Forschungs-Stack (Ollama + n8n + Rinnsal + KnowledgeDigest) |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Framework für autonome Agentenketten für Claude Code |
-| [gardener](https://github.com/ellmos-ai/gardener) | Minimalistischer, datenbankgestützter Prototyp eines LLM-Betriebssystems (4 Funktionen, 1 Tabelle) |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | Testframework für LLM-Betriebssysteme (7 Dimensionen) |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | Selbstgehosteter KI-Forschungs-Stack (Ollama + n8n + Rinnsal + KnowledgeDigest) |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Framework für autonome Agentenketten für Claude Code |
+| [gardener](https://github.com/open201miles/gardener) | Minimalistischer, datenbankgestützter Prototyp eines LLM-Betriebssystems (4 Funktionen, 1 Tabelle) |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | Testframework für LLM-Betriebssysteme (7 Dimensionen) |
 
 ### Desktop-Software und verwandte Werkzeuge
 

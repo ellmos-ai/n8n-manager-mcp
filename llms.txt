@@ -16,51 +16,51 @@ Part of the ellmos family. Node.js, MIT. Published as `n8n-manager-mcp` on npm. 
 
 ## Docs
 
-- [README (English)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README.md): navigation, target users, project capability/boundary table, tools, installation, and configuration
-- [README (Deutsch)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_de.md): German-language guide to installation, tools, configuration, and documented implementation limits
-- [README (Français)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_fr.md): French-language guide to installation, tools, configuration, and documented implementation limits
-- [README (Русский)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_ru.md): Russian-language guide to installation, tools, configuration, and documented implementation limits
-- [README (日本語)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_ja.md): Japanese-language guide to installation, tools, configuration, and documented implementation limits
-- [README (Español)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_es.md): Spanish-language guide to installation, tools, configuration, and documented implementation limits
-- [README (简体中文)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_zh.md): Simplified Chinese guide to installation, tools, configuration, and documented implementation limits
-- [README (हिन्दी)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_hi.md): Hindi guide to installation, tools, configuration, and documented implementation limits
-- [README (العربية)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_ar.md): Arabic guide to installation, tools, configuration, and documented implementation limits
-- [README (Português)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_pt.md): Portuguese guide to installation, tools, configuration, and documented implementation limits
-- [README (বাংলা)](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/README_bn.md): Bengali guide to installation, tools, configuration, and documented implementation limits
-- [SKILL.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/SKILL.md): Product skill instructions for autonomous agents and LLMs
-- [llm.txt](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/llm.txt): Compatibility pointer to canonical llms.txt and SKILL.md
-- [CONTRIBUTING.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/CONTRIBUTING.md): Bilingual contribution guidelines, implementation scope, Plan D workflow, version-freeze policy, and test/smoke commands
-- [CODE_OF_CONDUCT.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/CODE_OF_CONDUCT.md): Bilingual Community Code of Conduct based on Contributor Covenant v2.1
-- [NOTICE](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/NOTICE): Formal copyright and attribution notice for ellmos-ai and open-bricks
-- [THIRD_PARTY_LICENSES.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/THIRD_PARTY_LICENSES.md): Inventory of runtime and dev dependencies, permissive licenses (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause)
-- [THIRD_PARTY_LICENSES.txt](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/THIRD_PARTY_LICENSES.txt): Plain-text dependency and license inventory
-- [CHANGELOG.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/CHANGELOG.md): Release history and version notes
-- [SECURITY.md](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/SECURITY.md): Security policy, supported versions, reporting contacts, and published response, triage, and remediation commitments
-- [server.json](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/server.json): MCP Registry metadata for `io.github.ellmos-ai/n8n-manager-mcp`
-- [Glama listing](https://glama.ai/mcp/servers/ellmos-ai/n8n-manager-mcp): Public MCP directory page
+- [README (English)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README.md): navigation, target users, project capability/boundary table, tools, installation, and configuration
+- [README (Deutsch)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_de.md): German-language guide to installation, tools, configuration, and documented implementation limits
+- [README (Français)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_fr.md): French-language guide to installation, tools, configuration, and documented implementation limits
+- [README (Русский)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_ru.md): Russian-language guide to installation, tools, configuration, and documented implementation limits
+- [README (日本語)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_ja.md): Japanese-language guide to installation, tools, configuration, and documented implementation limits
+- [README (Español)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_es.md): Spanish-language guide to installation, tools, configuration, and documented implementation limits
+- [README (简体中文)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_zh.md): Simplified Chinese guide to installation, tools, configuration, and documented implementation limits
+- [README (हिन्दी)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_hi.md): Hindi guide to installation, tools, configuration, and documented implementation limits
+- [README (العربية)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_ar.md): Arabic guide to installation, tools, configuration, and documented implementation limits
+- [README (Português)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_pt.md): Portuguese guide to installation, tools, configuration, and documented implementation limits
+- [README (বাংলা)](https://github.com/open201miles/n8n-manager-mcp/blob/main/README_bn.md): Bengali guide to installation, tools, configuration, and documented implementation limits
+- [SKILL.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/SKILL.md): Product skill instructions for autonomous agents and LLMs
+- [llm.txt](https://github.com/open201miles/n8n-manager-mcp/blob/main/llm.txt): Compatibility pointer to canonical llms.txt and SKILL.md
+- [CONTRIBUTING.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/CONTRIBUTING.md): Bilingual contribution guidelines, implementation scope, Plan D workflow, version-freeze policy, and test/smoke commands
+- [CODE_OF_CONDUCT.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/CODE_OF_CONDUCT.md): Bilingual Community Code of Conduct based on Contributor Covenant v2.1
+- [NOTICE](https://github.com/open201miles/n8n-manager-mcp/blob/main/NOTICE): Formal copyright and attribution notice for ellmos-ai and open-bricks
+- [THIRD_PARTY_LICENSES.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/THIRD_PARTY_LICENSES.md): Inventory of runtime and dev dependencies, permissive licenses (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause)
+- [THIRD_PARTY_LICENSES.txt](https://github.com/open201miles/n8n-manager-mcp/blob/main/THIRD_PARTY_LICENSES.txt): Plain-text dependency and license inventory
+- [CHANGELOG.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/CHANGELOG.md): Release history and version notes
+- [SECURITY.md](https://github.com/open201miles/n8n-manager-mcp/blob/main/SECURITY.md): Security policy, supported versions, reporting contacts, and published response, triage, and remediation commitments
+- [server.json](https://github.com/open201miles/n8n-manager-mcp/blob/main/server.json): MCP Registry metadata for `io.github.ellmos-ai/n8n-manager-mcp`
+- [Glama listing](https://glama.ai/mcp/servers/open201miles/n8n-manager-mcp): Public MCP directory page
 - [Enterprise DNA listing](https://enterprisedna.co/directories/mcp/ellmos-ai-n8n-manager-mcp/): Public MCP directory page for the ellmos-ai namespace
 - [PulseMCP listing](https://www.pulsemcp.com/servers/ellmos-ai-n8n-manager): Public MCP directory page indexed as `ellmos-ai-n8n-manager`
-- [LICENSE](https://github.com/ellmos-ai/n8n-manager-mcp/blob/main/LICENSE): MIT license text
+- [LICENSE](https://github.com/open201miles/n8n-manager-mcp/blob/main/LICENSE): MIT license text
 - [npm package](https://www.npmjs.com/package/n8n-manager-mcp): Published artifact
 
 ## ellmos MCP family (sibling servers)
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem, process management, interactive sessions (46 tools)
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack discovery, profile management, control plane (20 tools)
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp): Persistent memory, knowledge garden, routing, swarm coordination, API probing (45 tools)
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp): Remote server operations and SSH-safe deployment helpers (8 tools)
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem, process management, interactive sessions (46 tools)
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack discovery, profile management, control plane (20 tools)
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp): Persistent memory, knowledge garden, routing, swarm coordination, API probing (45 tools)
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp): Remote server operations and SSH-safe deployment helpers (8 tools)
 
 ## Broader ellmos ecosystem
 
 - [BACH](https://github.com/ellmos-ai/bach): Full text-based OS for LLMs
 - [Rinnsal](https://github.com/ellmos-ai/rinnsal): Lightweight LLM agent infrastructure
-- [USMC](https://github.com/ellmos-ai/usmc): Shared memory primitive
+- [USMC](https://github.com/open201miles/usmc): Shared memory primitive
 
 ## Optional
 
-- [GitHub Issues](https://github.com/ellmos-ai/n8n-manager-mcp/issues): Bug reports and feature requests
+- [GitHub Issues](https://github.com/open201miles/n8n-manager-mcp/issues): Bug reports and feature requests
 - [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray): Optional Windows tool for checking orphaned MCP processes. n8n Manager is a configured candidate when launched through the supported `node_modules/n8n-manager-mcp/dist/index.js` entrypoint; additional process and apply checks still apply.
 
 ## Audience
